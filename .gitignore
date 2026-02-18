@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# BlueTool output
+bluetool-output/
+*.json
+!pyproject.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with secrets
+.bluetool/
